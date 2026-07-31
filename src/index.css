@@ -1,0 +1,140 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+  
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+.parent{
+  min-height: 100vh;
+  width: 100%;
+  background-color: #111;
+  padding: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.card{
+  height: 330px;
+  width: 280px;
+  border-radius: 30px;
+  background-color: #fff;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 0 12px rgb(47, 209, 223);
+}
+.card .top{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+.card img{
+  height: 40px;
+  width:  40px;
+  border-radius: 50%;
+  border: 1px solid #dadada;
+  padding: 2px;
+}
+.card button{
+  display: flex;
+  align-items: center;
+  border: 1px solid #dadada;
+  padding: 3px 6px;
+  font-size: 11px;
+  border-radius: 5px;
+  gap: 3px;
+  background-color: transparent;
+  color: #b1b1b1;
+}
+.top button:hover{
+  background-color: #ee6161;
+  color: #111;
+}
+.center h3{
+  font-size: 17px;
+  font-weight: 500;
+}
+.center h3 span{
+  font-size: 9px;
+  font-weight: 400;
+  color: #8b8b8b;
+}
+.center h2{
+  font-size: 20px;
+  font-weight: 600;
+}
+.center .tag{
+  display: flex;
+  gap: 5px;
+  margin-top: 10px;
+}
+.center .tag h4{
+  font-size: 10px;
+  background-color: #dadada;
+  color: #111;
+  font-weight: 500;
+  padding: 4px 8px;
+  border-radius: 5px;
+}
+.bottom{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1.5px solid #d8d3d3;
+  padding-top: 15px;
+}
+.bottom button{
+  background-color: black;
+  color: white;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 5px;
+  font-weight: 600;
+}
+.bottom h3{
+  font-size: 17px;
+}
+.bottom p{
+  font-size: 11px;
+  color: #8b8b8b;
+}
+.bottom button a{
+  text-decoration: none;
+  color: white;
+}
+
+/*! blink logo on hover  */
+.logo {
+  width: 100px;
+  transition: 0.3s;
+}
+
+.logo:hover {
+  animation: blink 2s infinite;
+}
+
+@keyframes blink {
+  0% {
+    opacity: 1;
+    filter: drop-shadow(0 0 5px white);
+  }
+
+  50% {
+    opacity: 0.4;
+    filter: drop-shadow(0 0 20px white);
+  }
+
+  100% {
+    opacity: 1;
+    filter: drop-shadow(0 0 5px white);
+  }
+}
